@@ -3185,9 +3185,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         );
         // 3. Physically strip raw .tex source and ALL teacher-only UI/modals from the student HTML
         updated = updated.replace(/<script id="default-tex-source" type="text\/plain">[\s\S]*?<\/script>/, '');
-        updated = updated.replace(//g, '');
-        updated = updated.replace(//g, '');
-        updated = updated.replace(//g, '');
 
         const blob = new Blob([updated], { type: 'text/html;charset=utf-8' });
         const url = URL.createObjectURL(blob);
